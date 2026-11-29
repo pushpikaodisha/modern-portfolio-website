@@ -1,61 +1,86 @@
 # Modern Portfolio Website
 
-A multi-page developer portfolio website built with semantic **HTML5**, modern **CSS3**, and **Vanilla JavaScript**, featuring dark/light theme persistence, filterable projects, testimonial carousel, and print-ready resume styles.
+> Multi-Page Developer Portfolio with Theme Persistence & Print CV
 
-![HTML5](https://img.shields.io/badge/HTML5-Semantic-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-Custom_Properties-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-ES6%2B-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)
+![HTML5 / CSS3](https://img.shields.io/badge/HTML5_%2F_CSS3-1e293b?style=flat-square) ![Vanilla ES6 JS](https://img.shields.io/badge/Vanilla_ES6_JS-1e293b?style=flat-square) ![Dark / Light Mode](https://img.shields.io/badge/Dark_%2F_Light_Mode-1e293b?style=flat-square) ![Print Ready](https://img.shields.io/badge/Print_Ready-1e293b?style=flat-square) ![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square)
 
-## Preview
+![Modern Portfolio Website Official Banner](docs/banner.svg)
 
-![Modern Portfolio Website Preview](docs/preview.png)
+## 📌 Executive Overview
 
-## Key Features
+Responsive 7-page developer portfolio built with semantic HTML5, CSS custom properties, and Vanilla JavaScript, featuring persistent dark/light themes, category project filtering, circular skill progress rings, and print-friendly resume styling.
 
-- **Dark / Light Theme Toggle**: Persistent theme switcher using `localStorage` and CSS custom properties.
-- **Interactive Portfolio**: Category filtering (`[data-filter]`) and accessible project preview modal (`Escape` key close).
-- **Skills & Testimonials**: Animated skill bars, CSS `conic-gradient` circular progress indicators, animated counters, and testimonial carousel.
-- **UX Enhancements**: Click-to-copy email toast notifications, automatic blog reading-time badges, sticky navbar with mobile drawer, back-to-top button, and `@media print` resume styling.
-- **Zero External Image Dependencies**: Self-contained inline SVG placeholder cards load reliably offline and online.
+### Key Features
+- Persistent Dark/Light theme switcher with `localStorage` and CSS custom properties
+- Filterable project gallery (`portfolio.html`) with accessible modal preview (`Escape` close)
+- Animated skill bars, CSS `conic-gradient` circular progress indicators, counters, and testimonial carousel
+- Click-to-copy email toast notifications, automatic blog reading-time badges, and `@media print` resume CSS
+- Self-contained inline SVG illustrations for reliable offline/online rendering
 
-## Tech Stack
+---
 
-- **Markup & Styles**: HTML5, CSS3 (Grid, Flexbox, Custom Properties)
-- **Scripting**: Vanilla JavaScript (ES6+, IntersectionObserver)
-- **Icons & Typography**: Font Awesome 6, Google Fonts (`Inter`)
+## 🏛️ System Architecture
 
-## Quick Start
+![Modern Portfolio Website Architecture Diagram](docs/diagram.svg)
 
-```bash
-git clone https://github.com/pushpikaodisha/modern-portfolio-website.git
-cd modern-portfolio-website
-python -m http.server 8080
-```
+---
 
-## Project Structure
+## 📷 Live Application Interface
 
-```text
-modern-portfolio-website/
-├── css/
-│   └── style.css
-├── docs/
-│   └── preview.png
-├── js/
-│   ├── animations.js
-│   ├── contact.js
-│   ├── main.js
-│   └── portfolio.js
-├── about.html
-├── blog.html
-├── contact.html
-├── index.html
-├── portfolio.html
-├── README.md
-├── skills.html
-└── testimonials.html
-```
+Below is a genuine live capture rendered from the running local application:
 
-## License
+![Modern Portfolio Website Live Interface](docs/preview.png)
 
-This project is licensed under the [MIT License](LICENSE).
+---
+
+## 🛠️ Tech Stack
+
+- **HTML5 Semantic Markup**
+- **CSS3 (Grid, Flexbox, Custom Properties)**
+- **Vanilla ES6 JavaScript**
+- **Font Awesome 6 & Inter Font**
+
+---
+
+## 🚀 How to Run
+
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/pushpikaodisha/modern-portfolio-website.git
+   cd modern-portfolio-website
+   ```
+
+2. Open `index.html` directly or serve locally with `python -m http.server 8080`.
+
+---
+
+## 👨‍💻 Author & Lead Maintainer
+
+<table>
+  <tr>
+    <td align="center" width="150" valign="middle">
+      <a href="https://github.com/pushpikaodisha">
+        <img src="https://github.com/pushpikaodisha.png" width="105" height="105" style="border-radius: 50%;" alt="Pushpika Odisha" />
+      </a>
+      <br /><br />
+      <b>Pushpika Odisha</b><br />
+      <sub><i>Full-Stack Engineer</i></sub>
+    </td>
+    <td valign="top">
+      <p>
+        Designed, engineered, and maintained by <b>Pushpika Odisha</b>. Full-Stack Engineer focused on building scalable web architectures, robust backend systems, and responsive, high-performance digital experiences.
+      </p>
+      <p>
+        <a href="https://github.com/pushpikaodisha"><img src="https://img.shields.io/badge/GitHub-pushpikaodisha-181717?style=flat-square&amp;logo=github&amp;logoColor=white" alt="GitHub Profile" /></a>
+        <a href="mailto:pushpikaodisha.contact@gmail.com"><img src="https://img.shields.io/badge/Email-pushpikaodisha.contact%40gmail.com-EA4335?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Contact Email" /></a>
+        <a href="https://github.com/pushpikaodisha?tab=repositories"><img src="https://img.shields.io/badge/Portfolio-Featured_Repositories-2563EB?style=flat-square&amp;logo=codeforces&amp;logoColor=white" alt="Portfolio" /></a>
+      </p>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 📄 License
+
+Distributed under the **MIT License**.
